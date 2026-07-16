@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SpringBootApp",
+            "request": "launch",
+            "mainClass": "com.bank.app.SpringBootApp",
+            "projectName": "online-banking-system_37327667"
+        }
+    ]
+}
